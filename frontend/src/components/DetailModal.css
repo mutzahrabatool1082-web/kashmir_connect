@@ -1,0 +1,118 @@
+.kc-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(5, 46, 22, 0.56);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.kc-modal {
+  width: 100%;
+  max-width: 640px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--kc-white);
+  border-radius: var(--kc-radius-lg);
+  box-shadow: var(--kc-shadow-lg);
+  border: 1px solid var(--kc-border-green);
+}
+
+.kc-modal__media {
+  position: relative;
+  height: 250px;
+  background: var(--kc-green-100);
+}
+
+.kc-modal__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.kc-modal__close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--kc-radius-full);
+  border: none;
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--kc-text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--kc-shadow-sm);
+}
+
+.kc-modal__body {
+  padding: 24px;
+}
+
+.kc-modal__title {
+  margin: 10px 0 6px;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--kc-text-primary);
+}
+
+.kc-modal__sub {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--kc-green-700);
+  font-size: 0.92rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.kc-modal__text {
+  margin: 0 0 18px;
+  color: var(--kc-text-secondary);
+  line-height: 1.65;
+}
+
+.kc-modal__facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 14px;
+  border-radius: var(--kc-radius-md);
+  background: var(--kc-green-50);
+  border: 1px solid var(--kc-green-100);
+  margin-bottom: 18px;
+}
+
+.kc-modal__fact-label {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--kc-green-700);
+}
+
+.kc-modal__fact-val {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--kc-text-primary);
+}
+
+.kc-modal__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid var(--kc-border);
+}
+
+@media (max-width: 560px) {
+  .kc-modal__facts {
+    grid-template-columns: 1fr;
+  }
+}
